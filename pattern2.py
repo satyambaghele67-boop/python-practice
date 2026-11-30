@@ -1,0 +1,416 @@
+# Inverse alphabet 
+# for i in range (1,10):
+#     for j in range(1,i+1):
+#         print(chr(64 +j),end= ' ')
+#     print()
+
+# continous alphabet triangle 
+# ch = 65
+# for i in range(1,6):
+#     for j in range(1,i+1):
+#         print(chr(64+j), end=" ")
+#         ch = ch +1
+#     print()
+    
+# for i in range(1,6):
+#     for j in range(1,i+1):
+#         print(chr(64+j), end=" ")
+#     print()
+
+
+# for i in range(5,0,-1):
+#     for j in range(1,i+1):
+#         print(chr(64+j), end=" ")
+#     print()
+
+#reverse alphabet tringle pattern 
+# for i in range(1,6):
+#     for j in range(i,0,-1):
+#         print(chr(64+j),end = " ")
+#     print()
+
+# for i in range(6,0,-1):
+#     for j in range(i,0,-1):
+#         print(chr(64+j),end = " ")
+#     print()
+
+#n= 5 for i in range
+# n = 5 
+# for i in range(n):
+#     for j in range(n):
+#         # if i ==0 or 
+
+# for i in range(1,10):
+#     for j in range(i,0,-1):
+#         print(chr(64+j),end = " ")
+#         print()
+
+
+
+# for i in range(1,6):
+#     print("*"*i)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
