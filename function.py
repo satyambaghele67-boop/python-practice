@@ -126,11 +126,20 @@
 #
 # return vs print
 ## peint (): otput    
-def find_max(a,b):
-    if a > b:
-        return a
-    else:
-        return b
+# def find_max(a,b):
+#     if a > b:
+#         return a
+#     else:
+#         return b
 
-find_max = find_max(6846,5756755)
-print("maximum number is :",result):
+# find_max = find_max(6846,5756755)
+# print("maximum number is :",result):
+
+# def student():
+#     name =  "satyam"
+#     age = 19
+
+
+#     print("name:",name)
+#     print("age:",age)
+# student()

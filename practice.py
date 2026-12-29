@@ -264,3 +264,116 @@
 #         odd_count = 0
 
 #         while 
+
+
+# num = int(input("Enter a number"))
+
+# temp = num 
+# digit_count = 0
+# digit_sum = 0
+# even_count = 0
+# odd_count = 0
+# largest = 0
+# reverse = 0
+
+# while temp > 0:
+
+#     digit = temp % 10
+
+#     digit_count += 1
+#     digit_sum += digit
+
+#     if digit % 2 == 0:
+#         even_count += 1
+#     else:
+#         odd_count += 1
+
+#     if digit > largest:
+#         largest = digit
+
+#     reverse = reverse * 10 + digit
+
+#     temp = temp // 10
+
+#     print("\n----- Number Analysis -----")
+# print("Original number:", num)
+# print("Total digits:", digit_count)
+# print("Sum of digits:", digit_sum)
+# print("Even digits:", even_count)
+# print("Odd digits:", odd_count)
+# print("Largest digit:", largest)
+# print("Reverse number:", reverse)
+
+# if num == reverse:
+#     print("palindrome number ")
+# else:
+#     print("not a polindrome number ")
+
+# if digit_sum % 2 == 0:
+#     print("digit sum is even ")
+# else:
+#     print("digit sum is odd")
+
+
+# n = int(input("Enter a number:"))
+
+# original = n 
+# reverse = 0
+# sum_digits = 0
+# count = 0
+# largest = 0
+# smallest = 9
+
+
+# while n > 0:
+#     digit = n% 10
+
+#     reverse = reverse * 10 + digit
+#     sum_digits = sum_digits + digit
+#     count = count + 1
+
+#     if digit > largest:
+#         largest = digit
+
+#     n = n // 10
+
+#     print("Original Number:", original)
+#     print("Reverse:", reverse)
+#     print("Number of digit:", count)
+#     print("Sum of digits:", sum_digits)
+#     print("Largest digit:", largest)
+#     print("Smallest digit:", smallest)
+
+# if original == reverse:
+#     print(" it is a palindrome")
+# else:
+#     print("it is not a palindrome")
+
+
+
+# name = input("Enter student name:")
+
+# m1 = int(input("Enter marks of maths:"))
+# m2= int(input("Enter marks of physics:"))
+# m3 = int(input("Enter marks of chemistry:"))
+# m4 = int(input("Enter marks of english:"))
+# m5 = int(input("Enter marks of computer:"))
+
+# total = m1 + m2 + m3 + m4 + m5
+# percentage = total / 5
+
+# print("\n ----- RESULT -----")
+# print("Name:", name)
+# print("Maths:", m1)
+# print("Physics:", m2)
+# print("Chemistry:", m3)
+# print("English:", m4)
+# print("computer:", m5)
+
+# print("Total:", total)
+# print("Parcentage:", percentage)
+
+# if percentage >= 90:
+#     print("Grade: A+")
+# elif percentage >= 80:
+#     print("Grade: A")
